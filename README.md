@@ -1,0 +1,2 @@
+# Handicraft_web-site_project
+IT IS A WEB PAGE FOR SELLING HANDICRAFTED GOODS ONLINE.
